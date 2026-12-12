@@ -9,9 +9,9 @@ Enligt kursplanen finns ett antal ladokmoment som registreras i Ladok när de ä
 
 | Kursens                     | Ladok moment enligt kursplan  | Betygsskala |
 |-----------------------------|-------------------------------|:-----------:|
-| kmom01 till kmom04          | Inlämningsuppgift 1 á 2.5hp   | U-G         |
-| kmom05 till kmom08          | Inlämningsuppgift 2 á 2.5hp   | U-G         |
-| kmom10                      | Inlämningsuppgift 3 á 2.5hp   | A-F, Fx     |
+| kmom01 till kmom03          | Inlämningsuppgift 1 á 2.5hp   | U-G         |
+| kmom04 till kmom06          | Inlämningsuppgift 2 á 2.5hp   | U-G         |
+| kmom07 + kmom08 + kmom10    | Inlämningsuppgift 3 á 2.5hp   | A-F, Fx     |
 
 Den sista inlämningen bestämmer kursens slutbetyg vilket utfärdas när samtliga moment godkänts.
 
