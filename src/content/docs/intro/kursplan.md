@@ -11,7 +11,7 @@ Kursplanen är kursens formella dokument som fastställts av högskolan. När ku
 
 ## Aktuell kursplan
 
-Från och med våren 2026 hittar du [kursplanen genom att söka på kurskoden DV1703 via BTH's hemsida](https://plan.bth.se/courses/DV1703) och kursen heter "Databasteknik".
+Från och med våren 2027 hittar du [kursplanen genom att söka på kurskoden DV1709 via BTH's hemsida](https://plan.bth.se/courses/DV1709) och kursen heter "Driftsättning av webbtjänster på Linux server".
 
 
 <!--

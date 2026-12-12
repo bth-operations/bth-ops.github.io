@@ -1,48 +1,33 @@
 ---
 title: Kursen ops
-description: Kursen Databasteknik har lär ut teori och praktik i databasteknik med relationsdatabaser och SQL tillsammans med applikationsprogrammering mot en databas.
+description: Kursen ops lär ut hur man driftsätter och driver en webbtjänst på en egen Linux-server.
 sidebar:
     order: 100
 ---
 
-import Figure from '@components/Figure.astro';
-import YouTube from '@components/YouTube.astro';
+:::caution[Under arbete]
+Kursen planeras till läsperiod 3 2027. Sidorna fylls på allt eftersom.
+:::
 
-{/*
-<Figure 
-    src="https://dbwebb.se/image/webtec/logo.png"
-/>
-*/}
+Kursen ops, "Driftsättning av webbtjänster på Linux server", handlar om att ta en webbtjänst från din egen dator
+till en server på internet och sedan hålla den igång. Du får en egen Linux-server och tar hand om den under hela
+kursen: installerar, driftsätter, övervakar, säkrar och återställer.
 
-Kursen Databasteknik, a.k.a. databas, lär ut teori och praktik i databasteknik med relationsdatabaser och SQL tillsammans med applikationsprogrammering mot en databas.
-
-Vi börjar med att installera en databas och komma igång med grunderna hur man jobbar mot en databas från terminalen och från desktop-verktyg.
-
-Därefter börjar vi modellera olika databaser och vi skapar dem med SQL. Databaserna fylls med data och vi använder frågespråket SQL för att ställa frågor mot datat.
-
-Näst steg blir att koppla en applikation mot databasen och där anvädner vi ett programmeringsspråk för att bygga applikationer som jobbar mot databasen.
-
-Vi fortsätter med att lära oss mer om relationsdatabaser och hur vi kan jobba mot dem.
+Din server kopplar in sig på kursens gemensamma server, **Torget**, och styr en avatar i spelet **Hallen**, en
+serverhall där incidenter händer och alla hjälps åt att hålla igång driften. Hur väl din server mår syns i spelet.
 
 
 
-Innehåll
-------------------------
+## Vad du lär dig
 
-Kursen omfattar följande områden:
+* **Unix och terminalen**: ssh, filsystemet, rättigheter, processer, paket och bash-skript.
 
-* Databasteknik med fokus på relationsmodellen.
+* **Tjänster och containrar**: systemd, Docker och Docker Compose, Caddy och HTTPS.
 
-* Modellering av databaser med ER-modellering (Entity-Relationship).
+* **Driftsättning**: från en git-tagg till produktion med CI, uppgradera och rulla tillbaka.
 
-* SQL för att skapa, uppdatera, radera och fråga databasen samt sammanställa rapporter.
+* **Övervakning och jour**: loggar, mätvärden, larm och incidenthantering.
 
-* SQL med lagrade procedurer, funktioner och triggers.
+* **Säkerhet**: härdning, nycklar och hemligheter, signerade anrop och OAuth.
 
-* Transaktioner i databas.
-
-* Databasprestanda och index.
-
-* Programmering av terminalbaserade applikationer för databaser, med objektorienterade programmeringstekniker.
-
-* Verktyg och tekniker som används vid utveckling av databaser och applikationer mot databaser.
+* **Återställning**: säkerhetskopior och att bygga upp servern från noll.

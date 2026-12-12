@@ -43,84 +43,34 @@ export default defineConfig({
 				{
 					label: 'Introduktion',
 					collapsed: true,
-					autogenerate: { directory: 'intro' },
+					items: [{ autogenerate: { directory: 'intro' } }],
 				},
 				{
-					label: 'Kursmoment',
-					autogenerate: { directory: 'kmom' },
-				},
-				{
-					label: 'Läromaterial',
+					label: 'Labbmiljö',
 					collapsed: true,
-					/* autogenerate: { directory: 'laromaterial' }, */
-					items: [
-						'laromaterial',
-						{ 
-							label: 'Labbmiljö (grund)',
-							autogenerate: { directory: 'laromaterial/labbmiljo' },
-							collapsed: true,
-						},
-						{ 
-							label: 'Labbmiljö (MariaDB)',
-							autogenerate: { directory: 'laromaterial/labbmiljo-mariadb' },
-							collapsed: true,
-						},
-						{ 
-							label: 'Kursrepo',
-							autogenerate: { directory: 'laromaterial/kursrepo' },
-							collapsed: true,
-						},
-						/*{ 
-							label: '⚠️ Kursrepo utvecklingsmiljö',
-							autogenerate: { directory: 'laromaterial/kursrepo-utvecklingsmiljo' },
-							collapsed: true,
-						},*/
-						{ 
-							label: 'Föreläsning',
-							autogenerate: { directory: 'laromaterial/forelasning' },
-							collapsed: true,
-						},
-						{ 
-							label: 'Övning',
-							autogenerate: { directory: 'laromaterial/ovning' },
-							collapsed: true,
-						},
-						/*{ 
-							label: '⚠️ Lab',
-							collapsed: true,
-							items: [
-								'laromaterial/lab',
-								'laromaterial/lab/lab_01/readme',
-								'laromaterial/lab/lab_02/readme',
-								'laromaterial/lab/lab_03/readme',
-								'laromaterial/lab/lab_04/readme',
-								'laromaterial/lab/readme',
-							],
-						},*/
-						{ 
-							label: 'Uppgift',
-							autogenerate: { directory: 'laromaterial/uppgift' },
-							collapsed: true,
-						},
-						{ 
-							label: 'Instruktion',
-							autogenerate: { directory: 'laromaterial/instruktion' },
-							collapsed: true,
-						},
-					],
+					items: [{ autogenerate: { directory: 'labbmiljo' } }],
 				},
+				{
+					label: 'Kursrepo',
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'kursrepo' } }],
+				},
+				{ slug: 'kmom01' },
+				{ slug: 'kmom02' },
+				{ slug: 'kmom03' },
+				{ slug: 'kmom04' },
+				{ slug: 'kmom05' },
+				{ slug: 'kmom06' },
+				{ slug: 'kmom07' },
+				{ slug: 'kmom08' },
+				{ slug: 'kmom10' },
 				{
 					label: 'Studieguide',
 					collapsed: true,
-					autogenerate: { directory: 'studieguide' },
+					items: [{ autogenerate: { directory: 'studieguide' } }],
 					/* items: [
 						{ label: 'Example Guide', slug: 'guides/example' },
 					],*/
-				},
-				{
-					label: 'Övrigt',
-					collapsed: true,
-					autogenerate: { directory: 'ovrigt' },
 				},
 			],
 		}),
